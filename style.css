@@ -257,3 +257,14 @@ input[type=checkbox]{width:20px;height:20px}
   .inside .stack{gap:4px}
   .inside .stack button{min-height:32px;padding-block:5px}
 }
+@media (max-height:540px) and (max-aspect-ratio:1/1){
+  .titlebox{left:50%;width:95%;top:50%;bottom:auto;transform:translate(-50%,-50%)}
+  .crown,footer{display:none}
+  h1{font-size:15vh}.wordmark{font-size:3vh}
+  nav{margin-top:5vh;min-width:140px;gap:0}
+  .launch,.quiet{min-height:10vh;font-size:4.2vh;padding:0}
+  .bar{flex-direction:column}
+}
+footer{align-items:center}
+footer .quit{margin-left:24px;margin-right:auto;min-height:28px;font-size:14px;gap:0;color:#d2edf8}
+footer .quit:hover{color:var(--gold)}
